@@ -2,7 +2,7 @@
 
 ARG CUDA_TAG=13.0.2
 ARG CUDA_ARCH=120
-ARG BASALT_MODELS="qwen4exp;qwen35;mistral5"
+ARG BASALT_MODELS="qwen4exp;qwen35;mistral5;museglimmer"
 ARG BASALT_REPO="https://github.com/jesdga95/basalt.git"
 
 # ------------------------------------------------------------------
